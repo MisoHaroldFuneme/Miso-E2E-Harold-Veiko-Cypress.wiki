@@ -33,6 +33,7 @@ Esquemas generados por Mockaroo https://mockaroo.com/schemas
 
 2. **Pool de Datos aleatorio dinámico:**
   Para la generación de pruebas se utilizó **Cypress** y para obtener los datos aleatorios se utilizó  **mockaroo** y así poder tener datos aleatorios dinámicos a través del consumo de un API.
+
 APIs generadas en Mockaroo https://mockaroo.com/apis
 
 3. **Escenario aleatorio:**
