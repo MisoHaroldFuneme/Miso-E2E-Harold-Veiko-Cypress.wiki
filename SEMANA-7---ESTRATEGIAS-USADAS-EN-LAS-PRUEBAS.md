@@ -29,12 +29,12 @@ Como ejemplo los archivos JSON los puede ver en:
 
 ![Json Mockaroo](https://github.com/MisoHaroldFuneme/Miso-E2E-Harold-Veiko-Cypress/blob/main/mockaroo.PNG)
 
-Esquemas generados por Mockaroo https://mockaroo.com/schemas
+    Esquemas generados por Mockaroo https://mockaroo.com/schemas
 
 2. **Pool de Datos aleatorio dinámico:**
-  Para la generación de pruebas se utilizó **Cypress** y para obtener los datos aleatorios se utilizó  **mockaroo** y así poder tener datos aleatorios dinámicos a través del consumo de un API.
+  Para la generación de pruebas se utilizó **Cypress** y para obtener los datos aleatorios se utilizó APIs generadas en **mockaroo**, estas se consumieron desde un archivo JS utilizando la **librería axios** que permitió generar las peticiones y validar los CORS (Las APIs quedaron expuestas con el usuario de Mockaroo).
 
-APIs generadas en Mockaroo https://mockaroo.com/apis
+    APIs generadas en Mockaroo https://mockaroo.com/apis
 
 3. **Escenario aleatorio:**
   Para la generación de pruebas se utilizó **Cypress** y para obtener los datos cada vez que se ejecute una prueba se utilizó **faker**.
