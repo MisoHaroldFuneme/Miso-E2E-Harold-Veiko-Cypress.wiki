@@ -1,8 +1,28 @@
+
+**# IMPORTANTE!**
+Tenga en cuenta que para ingresar a las plataformas, se debe ingresar las siguientes credenciales
+* Github
+  user: misoharoldfuneme@gmail.com
+  password: Miso-pruebas%2021
+* Mockaroo
+  user: misoharoldfuneme@gmail.com
+  password: Miso-pruebas%
+* Jira
+  user: misoharoldfuneme@gmail.com
+  password: Miso-pruebas%
+* Correo
+  mail: misoharoldfuneme@gmail.com
+  password: Miso-pruebas%
+
+**# RECOMENDACION**
+Teniendo en cuenta que la aplicación GHOST permite 100 peticiones, recomendamos ejecutar los escenarios por grupo (ejemplo: Positivos a-priori, Positivos a-priori random o Positivos escenarios aleatorios)
+
 ## ESTRATEGIAS USADAS
 Se desarrollaron los 120 escenarios que usan las 3 estrategias:
 1. **Pool de Datos a-priori:**
-  Para la generación de pruebas se utilizó **Cypress** y para generar datos a-priori de prueba se utilizó **mockaroo** por cada escenario de prueba. Los datos obtenidos son almacenados en un archivo JSON que son consumidos por los escenarios. 
+  Para la generación de pruebas se utilizó **Cypress** y para generación de Datapool a-priori se utilizó **mockaroo**, generando un esquema por cada escenario. Los datos obtenidos son almacenados en un archivo JSON que son consumidos por los escenarios. 
 Como ejemplo los archivos JSON los puede ver en:
+
 
 ![Json Mockaroo](https://github.com/MisoHaroldFuneme/Miso-E2E-Harold-Veiko-Cypress/blob/main/mockaroo.PNG)
 
