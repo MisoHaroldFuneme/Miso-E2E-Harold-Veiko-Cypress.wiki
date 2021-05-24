@@ -28,6 +28,7 @@ Como ejemplo los archivos JSON los puede ver en:
 
 
 ![Json Mockaroo](https://github.com/MisoHaroldFuneme/Miso-E2E-Harold-Veiko-Cypress/blob/main/mockaroo.PNG)
+
 Esquemas generados por Mockaroo https://mockaroo.com/schemas
 
 2. **Pool de Datos aleatorio dinámico:**
