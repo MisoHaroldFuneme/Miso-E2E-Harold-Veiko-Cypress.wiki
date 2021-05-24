@@ -50,7 +50,9 @@ En el siguiente link se puede apreciar las incidencias encontradas:
 https://team-1618174103572.atlassian.net/jira/software/c/projects/PRB/issues/?filter=allissues
 
 Las credenciales son:
+
  user: misoharoldfuneme@gmail.com
+
  password: Miso-pruebas%
 
 # EJECUCION DE CYPRESS
