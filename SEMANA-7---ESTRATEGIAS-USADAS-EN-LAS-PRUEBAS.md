@@ -1,8 +1,9 @@
 ## ESTRATEGIAS USADAS
 Se desarrollaron los 120 escenarios que usan las 3 estrategias:
 - Pool de Datos a-priori.
-  Se utilizó **mockaroo** para generar datos a-priori por cada escenario de prueba. Los datos son almacenados en un archivo JSON que son consumidos por los escenarios.
+  Para la generación de pruebas se utilizó **Cypress ** y para generar datos de prueba se utilizó **mockaroo** para generar datos a-priori por cada escenario de prueba. Los datos son almacenados en un archivo JSON que son consumidos por los escenarios.
 - Pool de Datos aleatorio dinámico.
+  Para la generación de pruebas se utilizó **Cypress** y para realizar 
 - Escenario aleatorio
 
 
