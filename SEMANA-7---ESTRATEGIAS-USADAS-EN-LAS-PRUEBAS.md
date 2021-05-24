@@ -51,9 +51,9 @@ https://team-1618174103572.atlassian.net/jira/software/c/projects/PRB/issues/?fi
 
 Las credenciales son:
 
- user: misoharoldfuneme@gmail.com
+     user: misoharoldfuneme@gmail.com
 
- password: Miso-pruebas%
+     password: Miso-pruebas%
 
 # EJECUCION DE CYPRESS
 Para la ejecución de cypress es necesario modificar el archivo **cypress.json** en:
