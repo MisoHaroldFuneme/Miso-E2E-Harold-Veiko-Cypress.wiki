@@ -15,3 +15,7 @@ Como ejemplo los archivos JSON los puede ver en:
 Para las 3 estrategias se realizaron pruebas de escenarios negativos y positivos, como se puede apreciar en la siguiente imagen:
 
 ![Estructura de los 3 escenarios](https://github.com/MisoHaroldFuneme/Miso-E2E-Harold-Veiko-Cypress/blob/main/escenarios.PNG)
+
+
+# SISTEMA DE REGISTRO DE INCIDENCIAS
+En el siguiente link se puede apreciar las incidencias encontradas:
