@@ -3,6 +3,7 @@ Se desarrollaron los 120 escenarios que usan las 3 estrategias:
 - **Pool de Datos a-priori:**
   Para la generación de pruebas se utilizó **Cypress** y para generar datos a-priori de prueba se utilizó **mockaroo** por cada escenario de prueba. Los datos obtenidos son almacenados en un archivo JSON que son consumidos por los escenarios. 
 Como ejemplo los archivos JSON los puede ver en:
+
 ![Json Mockaroo](https://github.com/MisoHaroldFuneme/Miso-E2E-Harold-Veiko-Cypress/blob/main/mockaroo.PNG)
 
 - **Pool de Datos aleatorio dinámico:**
