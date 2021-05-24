@@ -22,6 +22,7 @@ En el siguiente link se puede apreciar las incidencias encontradas:
 
 # EJECUCION DE CYPRESS
 Para la ejecución de cypress es necesario modificar el archivo **cypress.json** en:
+![Configuracion de cypress.json](https://github.com/MisoHaroldFuneme/Miso-E2E-Harold-Veiko-Cypress/blob/main/ConfigCypress.PNG)
 
 - Modificar el puerto de la web ghost, esto se realiza en **baseUrl**.
 - Modificar el usuario por el que tienen registrado en ghost, esto se realiza en **user**.
