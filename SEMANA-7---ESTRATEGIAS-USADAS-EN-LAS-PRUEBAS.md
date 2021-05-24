@@ -9,3 +9,4 @@ Se desarrollaron los 120 escenarios que usan las 3 estrategias:
 
 Para las 3 estrategias se realizaron pruebas de escenarios negativos y positivos, como se puede apreciar en la siguiente imagen:
 
+![Estructura de los 3 escenarios](https://drive.google.com/file/d/1jeyPD1eVtVjCGZSrLbkNOUxsa8yOB44k/view?usp=sharing)
