@@ -19,6 +19,7 @@ Para las 3 estrategias se realizaron pruebas de escenarios negativos y positivos
 
 # SISTEMA DE REGISTRO DE INCIDENCIAS
 En el siguiente link se puede apreciar las incidencias encontradas:
+https://team-1618174103572.atlassian.net/jira/software/c/projects/PRB/issues/?filter=allissues
 
 # EJECUCION DE CYPRESS
 Para la ejecución de cypress es necesario modificar el archivo **cypress.json** en:
